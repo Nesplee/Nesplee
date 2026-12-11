@@ -6,8 +6,9 @@
 
 ```
 $ whoami
-> Dimitri Nguyen : ex-restaurant manager turned dev
-> status: 42 Lausanne Student & Kepler Cheuvreux Intern
+> Dimitri Nguyen : ex-restaurant manager turned data engineer
+> status: 42 Lausanne Common Core completed, intern at Kepler Cheuvreux until January 2027
+> looking for: a Data Engineer / Data Analyst internship from February 2027
 > loves: family, cards, code
 ```
 
@@ -15,6 +16,7 @@ $ whoami
 
 <p>
 <a href="https://42lausanne.ch"><img src="https://img.shields.io/badge/42-Lausanne-060606?style=for-the-badge&logo=42&logoColor=c5ff4a&labelColor=060606" alt="42 Lausanne" /></a>
+<a href="https://nesplee.github.io/"><img src="https://img.shields.io/badge/Portfolio-nesplee.github.io-060606?style=for-the-badge&labelColor=060606" alt="Portfolio" /></a>
 </p>
 
 </div>
@@ -25,10 +27,10 @@ $ whoami
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Role-Software%20developer%20in%20training%2C%2042%20Lausanne-060606?style=flat-square&labelColor=060606&color=1a1a1a" alt="Role" />
+<img src="https://img.shields.io/badge/Role-Data%20Engineer%20%2F%20Data%20Analyst%20intern%2C%2042%20Lausanne-060606?style=flat-square&labelColor=060606&color=1a1a1a" alt="Role" />
 <img src="https://img.shields.io/badge/Background-10%20years%20running%20a%20restaurant-060606?style=flat-square&labelColor=060606&color=1a1a1a" alt="Background" />
 <br/>
-<img src="https://img.shields.io/badge/Focus-Systems%20programming%2C%20now%20moving%20into%20web%20%26%20infra-060606?style=flat-square&labelColor=060606&color=1a1a1a" alt="Focus" />
+<img src="https://img.shields.io/badge/Focus-Data%20pipelines%3A%20Airflow%2C%20n8n%2C%20PostgreSQL-060606?style=flat-square&labelColor=060606&color=1a1a1a" alt="Focus" />
 <img src="https://img.shields.io/badge/Also%20into-Music%2C%20movies%2C%20sports%2C%20blockchain-060606?style=flat-square&labelColor=060606&color=1a1a1a" alt="Also into" />
 
 </div>
@@ -55,7 +57,7 @@ $ whoami
         <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Apache Airflow" />
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
       </p>
-      <p align="center">Daily pipeline tracking Pokémon card prices across two markets, resilient to a source API that fails ~37% of calls — served through a custom dashboard, running unattended on a self-hosted VPS.</p>
+      <p align="center">Daily pipeline tracking Pokémon card prices across two markets, resilient to a source API that fails ~37% of calls, served through a custom dashboard and running unattended on a self-hosted VPS.</p>
     </td>
     <td width="50%" valign="top">
       <h4 align="center">📢 <a href="https://github.com/Nesplee/Daily-Jobs-Offers">ANNONCES</a></h4>
@@ -67,7 +69,7 @@ $ whoami
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
       </p>
-      <p align="center">Job-watch pipeline scraping and querying six Swiss job boards every morning, deduplicating and scoring results into a same-day digest, zero manual intervention.</p>
+      <p align="center">Job-watch pipeline scraping and querying nine Swiss job sources every morning, deduplicating and scoring results into a same-day digest, zero manual intervention.</p>
     </td>
   </tr>
 </table>
@@ -105,13 +107,14 @@ $ whoami
 
 <img src="Images/divider.png" width="100%" alt="" />
 
-<h3 align="center">🛠️ Currently working on</h3>
+<h3 align="center">🎓 Common Core completed</h3>
 <div align="center">
-  <h4>🎓 FT_TRANSCENDENCE</h4>
+  <h4>FT_TRANSCENDENCE</h4>
   <p>
-    <img src="https://img.shields.io/badge/status-in%20progress-dbab09?style=flat-square" alt="Status: in progress" />
+    <img src="https://img.shields.io/badge/status-completed-2ea44f?style=flat-square" alt="Status: completed" />
+    <img src="https://img.shields.io/badge/grade-123%2F100-2ea44f?style=flat-square" alt="Grade: 123/100" />
   </p>
-  <p>The final Common Core project: a full-stack web app, my last stretch before graduating the 42 Common Core.</p>
+  <p>The final Common Core project: a full-stack web app, handed in in December 2026. All seven circles of the 42 Common Core are now completed.</p>
 </div>
 
 <img src="Images/divider.png" width="100%" alt="" />
