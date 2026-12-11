@@ -80,41 +80,39 @@ $ whoami
 <table width="100%">
   <tr style="vertical-align: top;">
     <td width="50%" valign="top">
-      <h4 align="center">🐳 <a href="https://github.com/Nesplee/INCEPTION#readme">INCEPTION</a></h4>
+      <h4 align="center">🕹️ <a href="https://github.com/Nesplee/FT_TRANSCENDENCE#readme">FT_TRANSCENDENCE</a></h4>
       <p align="center">
         <img src="https://img.shields.io/badge/status-completed-2ea44f?style=flat-square" alt="Status: completed" />
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/NGINX-009639?style=flat-square&logo=nginx&logoColor=white" alt="NGINX" />
-        <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress" />
-        <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
       </p>
-      <p align="center">Multi-service Docker infrastructure: NGINX with TLS, WordPress, MariaDB, plus FTP, Redis, and n8n as bonus services.</p>
+      <p align="center">The final Common Core project: a full-stack web platform around a real-time co-op game, built with a team of five.</p>
     </td>
     <td width="50%" valign="top">
-      <h4 align="center">🌐 <a href="https://github.com/Nesplee/WEBSERV#readme">WEBSERV</a></h4>
+      <h4 align="center">📄 <a href="https://github.com/Nesplee/FT_RESUME#readme">FT_RESUME</a></h4>
       <p align="center">
         <img src="https://img.shields.io/badge/status-completed-2ea44f?style=flat-square" alt="Status: completed" />
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/C%2B%2B98-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++98" />
+        <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
       </p>
-      <p align="center">Non-blocking HTTP/1.1 server in C++98, built with my man <a href="https://github.com/isaiahrbs">@isaiahrbs</a>.</p>
+      <p align="center">Writing a resume for a real job offer, building the matching public profile, and defending both in an interview.</p>
     </td>
   </tr>
 </table>
 
 <img src="Images/divider.png" width="100%" alt="" />
 
-<h3 align="center">🎓 Common Core completed</h3>
+<h3 align="center">🎓 COMMON CORE FINISHED</h3>
 <div align="center">
-  <h4>FT_TRANSCENDENCE</h4>
   <p>
-    <img src="https://img.shields.io/badge/status-completed-2ea44f?style=flat-square" alt="Status: completed" />
-    <img src="https://img.shields.io/badge/grade-123%2F100-2ea44f?style=flat-square" alt="Grade: 123/100" />
+    <img src="https://img.shields.io/badge/December%2010%2C%202026-2ea44f?style=flat-square" alt="December 10, 2026" />
   </p>
-  <p>The final Common Core project: a full-stack web app, handed in in December 2026. All seven circles of the 42 Common Core are now completed.</p>
 </div>
 
 <img src="Images/divider.png" width="100%" alt="" />
@@ -122,12 +120,16 @@ $ whoami
 <h3 align="center">🧩 Stack</h3>
 <div align="center">
 
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=c,cpp,bash,linux,docker,nginx,wordpress,redis,python,postgres,fastapi,react" alt="Stack icons" /></a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=c,cpp,bash,linux,debian,docker,nginx,wordpress,php,redis,python,postgres,fastapi,react,ts,nodejs,express,prisma,tailwind,vite,git,vscode,vim,latex" alt="Stack icons" /></a>
 
 <p>
 <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB" />
 <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Apache Airflow" />
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+<img src="https://img.shields.io/badge/Phaser-8A2BE2?style=flat-square&logo=phaser&logoColor=white" alt="Phaser" />
+<img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+<img src="https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white" alt="VirtualBox" />
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </p>
 
 </div>
